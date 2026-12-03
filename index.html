@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Video Search</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 22px;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+header span { color: #ff3333; }
+
+main {
+  max-width: 500px;
+  margin: 90px auto;
+  padding: 20px;
+}
+
+h1 { font-size: 34px; }
+p { color: #bbb; }
+
+input {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 20px 0 12px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #ff3333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+}
+
+footer {
+  color: #888;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>▶ <span>MY</span> VIDEO SEARCH</header>
+
+<main>
+<h1>Find Your Videos</h1>
+<p>Search your favourite videos in one place.</p>
+
+<form action="https://www.youtube.com/results"
+method="GET" target="_blank">
+
+<input type="text" name="search_query"
+placeholder="Enter video name..." required>
+
+<button type="submit">🔍 Search Videos</button>
+</form>
+</main>
+
+<footer>Powered by YouTube Search</footer>
+
+</body>
+</html>
