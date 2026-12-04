@@ -1,13 +1,15 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Video Search</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -23,7 +25,9 @@ header {
   font-weight: bold;
 }
 
-header span { color: #ff3333; }
+header span {
+  color: #ff3333;
+}
 
 main {
   max-width: 500px;
@@ -31,8 +35,13 @@ main {
   padding: 20px;
 }
 
-h1 { font-size: 34px; }
-p { color: #bbb; }
+h1 {
+  font-size: 34px;
+}
+
+p {
+  color: #bbb;
+}
 
 input {
   width: 100%;
@@ -51,6 +60,11 @@ button {
   border: none;
   border-radius: 8px;
   font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d92323;
 }
 
 footer {
@@ -59,25 +73,36 @@ footer {
 }
 </style>
 </head>
+
 <body>
 
 <header>▶ <span>MY</span> VIDEO SEARCH</header>
 
 <main>
-<h1>Find Your Videos</h1>
-<p>Search your favourite videos in one place.</p>
+  <h1>Find Your Videos</h1>
 
-<form action="https://www.youtube.com/results"
-method="GET" target="_blank">
+  <p>Search your favourite videos in one place.</p>
 
-<input type="text" name="search_query"
-placeholder="Enter video name..." required>
+  <form action="https://www.youtube.com/results"
+        method="GET"
+        target="_blank">
 
-<button type="submit">🔍 Search Videos</button>
-</form>
+    <input
+      type="text"
+      name="search_query"
+      placeholder="Enter video name..."
+      required>
+
+    <button type="submit">
+      🔍 Search Videos
+    </button>
+
+  </form>
 </main>
 
-<footer>Powered by YouTube Search</footer>
+<footer>
+  Powered by YouTube Search
+</footer>
 
 </body>
 </html>
